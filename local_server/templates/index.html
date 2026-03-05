@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Voice Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>AI Voice Assistant</h1>
+        <div id="chat-window"></div>
+        <div class="input-area">
+            <textarea id="text-input" placeholder="Type your message..."></textarea>
+            <button id="send-text-btn">Send Text</button>
+        </div>
+        <div class="voice-area">
+            <button id="record-voice-btn">Record Voice</button>
+            <button id="stop-recording-btn" disabled>Stop Recording</button>
+        </div>
+        <audio id="audio-response" controls style="display: none;"></audio>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

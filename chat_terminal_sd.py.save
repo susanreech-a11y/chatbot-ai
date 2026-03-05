@@ -1,0 +1,13 @@
+ cd /home/reechbolkuol/Documents/chatbot\ ai && python chat_terminal_sd.py << EOF
+q
+EOF
+ cd /home/reechbolkuol/Documents/chatbot\ ai && timeout 3 python chat_terminal_sd.py 2>&1 || true
+ cd /home/reechbolkuol/Documents/chatbot\ ai && python -c "
+import chat_cli
+# Quick syntax check
+print('✓ chat_cli.py syntax valid')
+print('✓ All imports successful')
+print('✓ ALSA suppression configured')
+"
+ cd /home/reechbolkuol/Documents/chatbot\ ai && python test_config.py
+

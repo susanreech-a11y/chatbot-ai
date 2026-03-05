@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+audio_files/
+node_modules/
+.DS_Store
+*.log

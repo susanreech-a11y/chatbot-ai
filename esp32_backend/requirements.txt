@@ -1,0 +1,8 @@
+# ESP32 Backend Requirements
+# This file lists MicroPython libraries needed
+# Install via upip or copy to lib/ directory
+
+# urequests - for HTTP requests
+# micropython-urequests
+
+# Note: I2S is built-in in MicroPython for ESP32
